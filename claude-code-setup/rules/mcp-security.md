@@ -38,7 +38,7 @@ Agent workflows must not simultaneously hold all three of:
 
 Any two is acceptable. All three in a single agent scope is exploitable -- a prompt injection in RAG or a web result can chain through secrets to exfiltrate via the write path (demonstrated in CVE-2026-GitHub-Actions-Claude-Code).
 
-For appa-incident and similar workflows: use a dedicated read-only agent for untrusted input gathering, a separate agent (seeded only from KG and known-good config) for az CLI / secrets operations.
+For incident-response workflows: use a dedicated read-only agent for untrusted input gathering, a separate agent (seeded only from KG and known-good config) for az CLI / secrets operations.
 
 ## Remote MCP server authentication
 
